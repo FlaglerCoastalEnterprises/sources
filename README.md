@@ -1,1 +1,1 @@
-# sources
+Shared source list for Flagler Coastal Enterprises (On The Record and PublicDocket). sources.json is maintained by the daily Claude source scout. Muse adds suggestions to suggestions.json and never edits sources.json.
