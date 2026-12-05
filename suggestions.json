@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "name": "FDOT District 5 public meeting notices",
+    "url": "https://www.fdot.gov/topics/fdot-work-program/district-5-wp-public-hearings",
+    "why": "Replacement for the registry's dead FDOT District 5 URL (https://fdotwp1.dot.state.fl.us/PublicSyndication/publicmeetings.aspx/publicmeetings_district5), verified 404 on 2026-12-05 by Site Crew's pre-publish gate and re-verified by Product Crew the same day. This fdot.gov page (verified HTTP 200, 2026-12-05) is FDOT District Five's public-hearing page for state road projects — same coverage as the dead entry. Scout: swap the URL on the existing entry; do not add a duplicate.",
+    "added": "2026-12-05"
+  }
+]
