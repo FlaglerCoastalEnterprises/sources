@@ -11,6 +11,8 @@
     "name": "St. Johns County Commission agendas",
     "url": "https://stjohnsclerk.com/board-records/",
     "why": "Replacement for the registry's dead St. Johns County Commission agendas URL (https://stjohnsclerk.com/records/board-records/agendas), verified 404 on 2026-12-08. This stjohnsclerk.com page (verified HTTP 200, 2026-12-08) is the Clerk's board-records page carrying the commission agendas \u2014 same coverage as the dead entry. Scout: swap the URL on the existing entry; do not add a duplicate.",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "reviewed": "2026-12-10",
+    "result": "not swapped: check.mjs blocks removing the old URL, the old URL still loads (schedule only), and the suggested page could not be opened by this run; current agenda PDFs are posted under stjohnsclerk.com/wp-content/uploads/"
   }
 ]
