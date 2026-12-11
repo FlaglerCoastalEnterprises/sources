@@ -19,6 +19,8 @@
     "name": "St. Johns County Commission agendas — verified agendas index (follow-up)",
     "url": "https://stjohnsclerk.com/board-records/agendas/",
     "why": "Follow-up to the 2026-12-09 suggestion above, answering its 2026-12-10 review note ('the suggested page could not be opened by this run'). R&D opened this URL firsthand on 2026-12-10: it is the Clerk's live 'Agendas and Minutes' index — dated rows with Agenda / Approved Minutes / GovTV links, current through the 12/15/2026 agenda. This is the exact replacement for the registry entry's URL (https://stjohnsclerk.com/records/board-records/agendas, which now serves only the meeting schedule and a records phone number, no agendas inline). Same coverage as the entry claims. The remaining blocker is check.mjs blocking URL removal, not the replacement's validity. Scout: swap the URL on the existing entry once check.mjs permits a swap-with-reason; do not add a duplicate. FDOT entry above likewise re-verified firsthand 2026-12-10 (current District Five hearing Dec. 14-18, 2026) and blocked only by the same check.mjs rule.",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "reviewed": "2026-12-11",
+    "result": "added: new address set as agenda_url and meetings_url on the existing entry (verified 2026-12-11); old URL kept because check.mjs blocks removal"
   }
 ]
