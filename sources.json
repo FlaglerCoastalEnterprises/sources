@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "publisher": "Flagler Coastal Enterprises LLC",
  "home": "https://github.com/FlaglerCoastalEnterprises/sources",
  "raw_url": "https://raw.githubusercontent.com/FlaglerCoastalEnterprises/sources/main/sources.json",
@@ -38,7 +38,9 @@
    "tier_label": "Official record",
    "covers": "County services, news releases, budgets",
    "watch": "News releases, budget documents",
-   "verified": "2026-12-22"
+   "verified": "2027-01-02",
+   "note": "Jan 2, 2027: returns HTTP 403 to automated fetches (bot block, not a dead link); use the county CivicClerk API for meetings.",
+   "bot_access": "blocked"
   },
   {
    "name": "Flagler County Emergency Management",
@@ -92,7 +94,7 @@
    "tier_label": "Official record",
    "covers": "Public safety news, arrests, budget",
    "watch": "News releases",
-   "verified": "2026-12-22"
+   "verified": "2027-01-02"
   },
   {
    "name": "Flagler County Supervisor of Elections",
@@ -116,9 +118,9 @@
    "tier_label": "Official record",
    "covers": "Property values, taxable value, exemptions",
    "watch": "Annual tax roll and value changes",
-   "verified": "2026-12-23",
+   "verified": "2027-01-02",
    "bot_access": "blocked",
-   "note": "Automated fetch refused on 2026-12-07; check by hand."
+   "note": "Jan 2, 2027: redirects to https://flaglerpa.com and still returns HTTP 403 to automated fetches; check by hand. Earlier: Automated fetch refused on 2026-12-07; check by hand."
   },
   {
    "name": "Flagler County Tax Collector",
@@ -167,8 +169,8 @@
    "tier_label": "Official record",
    "covers": "City Council and board meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-30",
-   "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2026",
+   "verified": "2027-01-02",
+   "meetings_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2027",
    "bot_access": "open",
    "publicdocket_body": "pc",
    "agenda_url": "https://www.palmcoast.gov/agendas/meetings/city-council/2027",
@@ -183,7 +185,7 @@
    "tier_label": "Official record",
    "covers": "City news, projects, budget",
    "watch": "News releases, project updates",
-   "verified": "2026-12-23"
+   "verified": "2027-01-02"
   },
   {
    "name": "City of Bunnell agendas and minutes",
@@ -194,12 +196,13 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "New agendas, minutes",
-   "verified": "2026-12-30",
+   "verified": "2027-01-02",
    "publicdocket_body": "bun",
    "meetings_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
    "agenda_url": "https://bunnellcity.granicus.com/ViewPublisher.php?view_id=1",
    "platform": "Granicus (agenda PDFs on granicus_production_attachments.s3.amazonaws.com; packets on cloudfront)",
-   "bot_access": "open"
+   "bot_access": "open",
+   "note": "Jan 2, 2027: Granicus ViewPublisher page lists upcoming meetings (Jan 4, Jan 5 PZA, Jan 7 Amendment 3 workshop) with agenda packet PDFs on d3n9y02raazwpg.cloudfront.net; minutes link for Dec 14, 2026 posted. All fetched by an automated reader."
   },
   {
    "name": "City of Flagler Beach",
@@ -245,7 +248,8 @@
    "meetings_url": "https://mybeverlybeach.org/news-%26-announcements",
    "agenda_url": "https://mybeverlybeach.org/news-%26-announcements",
    "platform": "Town website (GoDaddy site builder); meeting dates listed under 'Meetings, news & announcements'; no agenda system found",
-   "bot_access": "open"
+   "bot_access": "open",
+   "publicdocket_body": "bev"
   },
   {
    "name": "Town of Marineland",
@@ -297,7 +301,7 @@
    "tier_label": "Established newsroom",
    "covers": "Daily local news across the county",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-22"
+   "verified": "2027-01-02"
   },
   {
    "name": "Palm Coast Observer",
@@ -308,8 +312,8 @@
    "tier_label": "Established newsroom",
    "covers": "Weekly local news for Palm Coast and Flagler",
    "watch": "Use as a lead; confirm with the official record",
-   "verified": "2026-12-23",
-   "note": "Dec 2026: search shows current stories; an automated fetch of one article returned a client error and the Palm Coast section page served a stale copy. Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
+   "verified": "2027-01-02",
+   "note": "Jan 2, 2027: homepage returns HTTP 403 to automated fetches; newsroom is active (check by hand or through search). Earlier: Dec 2026: search shows current stories; an automated fetch of one article returned a client error and the Palm Coast section page served a stale copy. Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
   },
   {
    "name": "Daytona Beach News-Journal",
@@ -690,8 +694,8 @@
    "tier_label": "Official record",
    "covers": "County Commission and news",
    "watch": "Statewide trends",
-   "verified": "2026-12-23",
-   "note": "Automated fetch refused on 2026-12-08; check by hand.",
+   "verified": "2027-01-02",
+   "note": "Jan 2, 2027: returns HTTP 403 to automated fetches (bot block); site is live. Earlier: Automated fetch refused on 2026-12-08; check by hand.",
    "bot_access": "blocked"
   },
   {
@@ -703,9 +707,9 @@
    "tier_label": "Official record",
    "covers": "City Commission meetings",
    "watch": "Statewide trends",
-   "verified": "2026-12-23",
+   "verified": "2027-01-02",
    "bot_access": "blocked",
-   "note": "Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
+   "note": "Jan 2, 2027: returns HTTP 403 to automated fetches (bot block); site is live. Earlier: Shell fetch returned 403 on 2026-12-23 (bot block, not a dead link)."
   },
   {
    "name": "Miami Herald",
@@ -728,7 +732,7 @@
    "tier_label": "Established newsroom",
    "covers": "Public radio news for South Florida",
    "watch": "State leads",
-   "verified": "2026-12-23"
+   "verified": "2027-01-02"
   },
   {
    "name": "Executive Office of the Governor",
@@ -761,8 +765,8 @@
    "tier_label": "Official record",
    "covers": "Bills, votes, appropriations",
    "watch": "Local projects in the budget",
-   "verified": "2026-12-21",
-   "note": "myfloridahouse.gov now redirects to https://www.flhouse.gov (checked 2026-12-08). As of Dec 21, 2026 this address redirects to https://www.flhouse.gov."
+   "verified": "2027-01-02",
+   "note": "Jan 2, 2027: this address now redirects to https://www.flhouse.gov (HTTP 200); old URL kept because entries are never removed. Earlier: myfloridahouse.gov now redirects to https://www.flhouse.gov (checked 2026-12-08). As of Dec 21, 2026 this address redirects to https://www.flhouse.gov."
   },
   {
    "name": "Florida Division of Elections",
@@ -773,7 +777,7 @@
    "tier_label": "Official record",
    "covers": "Statewide elections, candidates, campaign finance",
    "watch": "Candidates and finance reports",
-   "verified": "2026-12-21"
+   "verified": "2027-01-02"
   },
   {
    "name": "Florida Auditor General",
@@ -1445,8 +1449,33 @@
    "tier_label": "Established newsroom",
    "covers": "Local news from Palm Coast, Flagler Beach, Bunnell and Flagler County government",
    "watch": "Palm Coast City Council, County Commission, courts and development",
-   "verified": "2026-12-21",
+   "verified": "2027-01-02",
    "note": "Bylined local reporting; publishes editorial standards and a corrections policy (askflagler.com/about). Checked Dec 21, 2026."
+  },
+  {
+   "name": "City of Palm Coast procurement (Bonfire portal)",
+   "url": "https://palmcoastgov.bonfirehub.com/portal/?tab=openOpportunities",
+   "region": "flagler",
+   "area": "Palm Coast",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "City bids, requests for proposals and sole-source notices",
+   "watch": "New solicitations and due dates (e.g., RFP-CD-27-12 animal control and shelter services, due Jan 13, 2027)",
+   "verified": "2027-01-02",
+   "bot_access": "open",
+   "note": "Linked from https://palmcoast.gov/procurement; the portal page loaded for an automated reader on 2027-01-02."
+  },
+  {
+   "name": "Florida Department of Revenue, Property Tax Oversight",
+   "url": "https://floridarevenue.com/property/Pages/Home.aspx",
+   "region": "state",
+   "area": "Florida",
+   "tier": 1,
+   "tier_label": "Official record",
+   "covers": "Property tax rules, TRIM compliance and bulletins to local officials (e.g., PTO 26-21 on Amendment 3 exemptions)",
+   "watch": "New bulletins affecting Flagler tax rolls, millage notices and exemptions",
+   "verified": "2027-01-02",
+   "bot_access": "open"
   }
  ],
  "perspectives": "We read newsrooms from across the political spectrum. A fact is a fact wherever it is reported; opinion is never published as fact, and every lead is confirmed against the official record.",
